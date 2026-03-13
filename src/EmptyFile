@@ -1,0 +1,7 @@
+public class EmptyFileTest {
+    public static void main(String[] args) {
+        System.out.println("Test content added successfully!");
+    }
+}
+
+// Added content
