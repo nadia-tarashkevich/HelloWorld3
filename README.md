@@ -29,7 +29,7 @@ Manual steps (if you prefer to do it yourself)
 
 2) Create feature branch and change a line:
 
-   git checkout -b feature-a
+   git checkout -b feature-a13111,
    # edit src/Main.java: change the greeting line to say "Hello from feature-a!"
    git commit -am "feature-a: change greeting"
 
